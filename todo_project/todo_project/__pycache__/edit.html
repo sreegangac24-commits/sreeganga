@@ -1,0 +1,11 @@
+<h2>Edit To-Do</h2>
+
+<form method="post">
+{% csrf_token %}
+Subject:<br>
+<input type="text" name="subject" value="{{ todo.subject }}"><br>
+Notes:<br>
+<textarea name="notes">{{ todo.notes }}</textarea><br>
+<button type="submit">Update</button>
+</form>
+

@@ -1,0 +1,14 @@
+<h1>To-Do List</h1>
+
+<a href="{% url 'add' %}">Add New To-Do</a>
+
+<ul>
+{% for todo in todos %}
+  <li>
+    <b>{{ todo.subject }}</b><br>
+    {{ todo.notes }}<br>
+    <a href="{% url 'edit' todo.id %}">Edit</a>
+    <a href="{% url 'delete' todo.id %}">Delete</a>
+  </li>
+{% endfor %}
+</ul>
